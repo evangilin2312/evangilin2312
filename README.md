@@ -3,7 +3,7 @@
 
 - 🌱 pursuing my Btech degree in MNM Jain Engineering college *.
 
-- 👨‍💻 All of my projects are available at [https://evangilin2312.github.io/portfolio/]
+- 👨‍💻 All of my projects are available at [https://remarkable-cactus-40a30d.netlify.app/]
 
 - 💬 Ask me about *HTML,CSS,JAVASCRIPT,REACT,NODEJS,MONGODB*
 
